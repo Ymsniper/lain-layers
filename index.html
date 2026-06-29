@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Layers</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<div class="app">
+  <header class="bar">
+    <div class="brand">layers</div>
+    <div id="toast" class="toast"></div>
+  </header>
+
+  <div class="grid">
+    <aside class="log-panel">
+      <div class="log-head">
+        <span class="log-label">Entries</span>
+      </div>
+      <button class="new-btn" id="newBtn">+ new layer</button>
+      <ul class="entry-list" id="entryList"></ul>
+    </aside>
+    <section class="viewer" id="viewer"></section>
+  </div>
+</div>
+
+<!-- title card overlay -->
+<div id="titlecard">
+  <div id="tc-bg"></div>
+  <div id="tc-echo" aria-hidden="true"></div>
+  <div id="tc-stage">
+    <div id="tc-word"></div>
+  </div>
+  <div id="tc-caption"></div>
+</div>
+
+<!-- voice settings panel -->
+<div id="settingsPanel" class="settings-panel">
+  <button id="settingsToggle" class="settings-toggle">⚙ voice</button>
+  <div id="settingsBody" class="settings-body">
+    <label class="field-label">Voice variant</label>
+    <select id="voiceSelect"></select>
+    <label class="field-label">Rate <span id="rateVal"></span></label>
+    <input type="range" id="rateRange" min="80" max="260" value="150" />
+    <label class="field-label">Pitch <span id="pitchVal"></span></label>
+    <input type="range" id="pitchRange" min="0" max="99" value="50" />
+    <label class="field-label">Reverb <span id="reverbVal"></span></label>
+    <input type="range" id="reverbRange" min="0" max="200" value="100" />
+    <label class="field-label">Echo <span id="echoVal"></span></label>
+    <input type="range" id="echoRange" min="0" max="100" value="45" />
+    <label class="field-label">Echo delay <span id="echoDelayVal"></span></label>
+    <input type="range" id="echoDelayRange" min="50" max="600" value="323" />
+    <label class="field-label">Audio speed <span id="speedVal"></span></label>
+    <input type="range" id="speedRange" min="0.5" max="1.4" step="0.05" value="1.0" />
+    <button id="testVoiceBtn" class="btn primary" style="margin-top:8px;width:100%;">▶ test voice</button>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
